@@ -19,7 +19,7 @@ Add initial content for iSpy Wiki
 
 ## Reasoning
 
-### Key Software Offerings
+ Key Software Offerings
 
 1. **GhostNet**: A highly secure virtual private network (VPN) that anonymizes internet traffic, utilizing military-grade encryption to protect users against data leaks, unauthorized tracking, and surveillance.
 
@@ -27,7 +27,7 @@ Add initial content for iSpy Wiki
 
 3. **TraceLess**: A privacy-focused browser extension that actively blocks tracking technologies used by advertisers and websites, providing users with tools to maintain an anonymous digital footprint.
 
-### Vision for Digital Privacy
+ Vision for Digital Privacy
 
 iSpy envisions a future where personal data remains personal. Through user-friendly, high-security tools, iSpy aims to give individuals back control over their data and create a safer digital space where privacy is respected. iSpy is committed to transparency, ethical data usage, and empowering users with the knowledge and tools they need to protect their privacy in an interconnected world.
 
@@ -46,7 +46,7 @@ Given iSpy’s commitment to privacy and security, the license selection is base
   
 - **Mozilla Public License (MPL 2.0)**: MPL 2.0 serves as a middle-ground license, requiring only modified files to be open-sourced while allowing other files to remain proprietary. This flexibility supports integration with other systems while ensuring community access to improvements in the core code.
 
-### License Recommendation
+ License Recommendation
 
 For iSpy’s privacy-focused mission, **GPL v3** or **MPL 2.0** would be well-aligned. **GPL v3** is ideal for projects prioritizing maximum transparency and collaboration, while **MPL 2.0** allows flexibility in commercial partnerships while protecting core code contributions. Both licenses reflect iSpy’s dedication to user protection, trust, and privacy.
 
