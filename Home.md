@@ -13,12 +13,11 @@ Add initial content for iSpy Wiki
 <a href="#Conclusion">Conclusion</a>
 
 ## Introduction
-<h1> id="Introduction">Introduction</h1>
+
 
 **iSpy** is a privacy-first software company dedicated to safeguarding digital security and empowering users to retain complete control over their personal data. In a world increasingly vulnerable to data breaches, surveillance, and cyber threats, iSpy’s mission is to provide intuitive, robust software solutions that ensure confidentiality, security, and digital autonomy.
 
 ## Reasoning
-<h1> id="Reasoning">Reasoning</h1>
 
 ### Key Software Offerings
 
@@ -35,7 +34,7 @@ iSpy envisions a future where personal data remains personal. Through user-frien
 ---
 
 ## License
-<h1> id="License">License</h1>
+
 
 [GNU General Public License (GPL v3)](https://www.gnu.org/licenses/gpl-3.0.html) or [Mozilla Public License (MPL 2.0)](https://www.mozilla.org/en-US/MPL/2.0/)
 
@@ -54,6 +53,6 @@ For iSpy’s privacy-focused mission, **GPL v3** or **MPL 2.0** would be well-al
 ---
 
 ## Conclusion
-<h1> id="Conclusion">Conclusion</h1>
+
 
 iSpy’s open-source license selection reflects its mission to secure digital privacy and protect user data, ensuring both collaborative innovation and flexibility in privacy software development. Through tools like GhostNet, iSecure Vault, and TraceLess, iSpy empowers users to retain control over their personal information, fostering a safer, privacy-respecting digital environment.
