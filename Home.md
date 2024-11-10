@@ -2,7 +2,7 @@ Welcome to the ispy-Assignement-4 wiki!
 
 Add initial content for iSpy Wiki
 
-<h1># Table of contents </h1>
+<h1>Table of contents </h1>
 
 <a href="#Introduction">Introduction</a>
 
